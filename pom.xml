@@ -30,18 +30,18 @@
         <maven.compiler.source>1.8</maven.compiler.source>
         <maven.compiler.target>1.8</maven.compiler.target>
 		<fod.dir>fod</fod.dir>
-        <h2.version>1.4.197</h2.version>
+        <h2.version>2.1.210</h2.version>
         <passay.version>1.5.0</passay.version>
         <bootstrap.version>4.5.3</bootstrap.version>
         <jquery.version>3.5.1</jquery.version>
         <font-awesome.version>5.15.2</font-awesome.version>
         <chartjs.version>2.9.4</chartjs.version>
-        <axios.version>0.21.1</axios.version>
-        <springdoc-openapi.version>1.4.3</springdoc-openapi.version>
-        <jwt.version>0.9.1</jwt.version>
+        <axios.version>1.18.0</axios.version>
+        <springdoc-openapi.version>1.7.0</springdoc-openapi.version>
+        <jwt.version>0.12.0</jwt.version>
         <jackson-bom.version>2.13.0</jackson-bom.version>
         <groovy.version>3.0.8</groovy.version>
-        <selenium.version>4.0.0-rc-2</selenium.version>
+        <selenium.version>4.52.0</selenium.version>
         <junit.version>4.12</junit.version>
         <fortify.version>21.2.3</fortify.version>
         <skip.unit.tests>true</skip.unit.tests>
@@ -198,7 +198,7 @@
         <dependency>
             <groupId>org.apache.maven.wagon</groupId>
             <artifactId>wagon-http</artifactId>
-            <version>3.4.1</version>
+            <version>3.5.3</version>
         </dependency>
 
         <dependency>
